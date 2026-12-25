@@ -6,7 +6,7 @@
 
 import Foundation
 
-/// An object that provides helper functions for conding and deconding responses.
+/// An object that provides helper functions for encoding and decoding responses.
 /// :nodoc:
 public class Coder: AnyCoder {
     

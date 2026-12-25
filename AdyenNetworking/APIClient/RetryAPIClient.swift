@@ -7,7 +7,7 @@
 import Foundation
 
 /// :nodoc:
-/// An API Client that enables retying request on the basis of a closure.
+/// An API Client that enables retrying requests on the basis of a closure.
 public protocol AnyRetryAPIClient: APIClientProtocol {
     /// :nodoc:
     typealias ShouldRetryHandler<T> = (_ result: Result<T, Error>) -> Bool
@@ -26,7 +26,7 @@ extension AnyRetryAPIClient {
 }
 
 /// :nodoc:
-/// An API Client that enables retying request on the basis of a closure or a retry count.
+/// An API Client that enables retrying requests on the basis of a closure or a retry count.
 public final class RetryAPIClient: AnyRetryAPIClient {
     /// :nodoc:
     private let apiClient: APIClientProtocol
