@@ -7,7 +7,7 @@
 import Foundation
 
 /// :nodoc:
-/// An API Client that enables retying request on error.
+/// An API Client that enables retrying requests on error.
 public final class RetryOnErrorAPIClient: APIClientProtocol {
     
     /// :nodoc:
